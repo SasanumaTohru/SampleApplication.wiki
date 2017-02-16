@@ -1,5 +1,10 @@
-パッケージの説明
+# パッケージの説明
 
-* BusinessObject
-* FoundationObject
-* PrimitiveObject
+## BusinessObject
+　組織または業務における固有の概念。
+
+## FoundationObject
+　一般的な概念。
+
+## PrimitiveObject
+　一般的かつ基礎的な概念。
